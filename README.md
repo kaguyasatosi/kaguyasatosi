@@ -1,19 +1,13 @@
-<div align="center">
+# Hi there, I'm Ridho 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Halo%2C+saya+Ridho+%F0%9F%91%8B;Laravel+Developer;Mahasiswa+S2+Teknologi+Informasi" alt="Halo, saya Ridho" />
+My name is **Muhammad Ridho Assyifa, S.Kom**. I'm currently pursuing a Master's degree in Information Technology at Universitas Duta Bangsa Surakarta.
 
-### Muhammad Ridho Assyifa, S.Kom
+I build information systems that make daily work in educational institutions simpler and faster.
 
-*"AI is just a tool. The architect is still human."*
+## AI is just a tool. The architect is still human.
 
-Mahasiswa **Magister Teknologi Informasi**<br>
-Universitas Duta Bangsa Surakarta
-
-Saya membangun sistem informasi yang membuat<br>
-pekerjaan di lembaga pendidikan lebih rapi dan cepat.
-
-**Laravel** · **PHP** · **Tailwind CSS** · **Alpine.js** · **MySQL** · **Flutter**
-
-`Architect → Prompt → Validate → Refine → Deploy`
-
-</div>
+- 🔭 I'm currently working on school management systems
+- 🎓 I'm currently studying Enterprise IT Architecture
+- 💬 Ask me about web development with Laravel
+- 🛠️ Tech I use: PHP, Laravel, Tailwind CSS, Alpine.js, MySQL, Flutter
+- ⚡ My workflow: Architect → Prompt → Validate → Refine → Deploy
