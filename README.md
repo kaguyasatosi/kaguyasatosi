@@ -6,17 +6,23 @@
 
 ### 👨‍💻 Tentang Saya
 
-```php
-<?php
+<p align="center">
+  <b>Muhammad Ridho Assyifa, S.Kom</b><br>
+  <i>Mengubah urusan yang ribet jadi beberapa klik ⚡</i>
+</p>
 
-$developer = [
-    'nama'     => 'Muhammad Ridho Assyifa, S.Kom',
-    'studi'    => 'Magister Teknologi Informasi, Universitas Duta Bangsa Surakarta',
-    'fokus'    => 'Sistem informasi untuk lembaga pendidikan',
-    'stack'    => ['Laravel', 'Tailwind CSS', 'Alpine.js', 'Flutter'],
-    'motto'    => 'Ngoding, deploy, perbaiki, ulangi.',
-];
-```
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🎓<br>Pendidikan</h3>
+      <p><b>S.Kom</b> · Sedang menempuh<br>Magister Teknologi Informasi<br>Universitas Duta Bangsa Surakarta</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>💻<br>Fokus</h3>
+      <p>Membangun <b>sistem informasi</b><br>yang memudahkan kerja<br>lembaga pendidikan</p>
+    </td>
+  </tr>
+</table>
 
 ### 🛠️ Tech Stack
 
@@ -26,10 +32,28 @@ $developer = [
 
 ### 🚀 Proyek
 
-| Proyek | Keterangan | Teknologi |
-|---|---|---|
-| **Portal Sekolah** | Panel admin: KPI, akademik, kepegawaian, notifikasi | Laravel, Tailwind |
-| [**absennow**](https://github.com/kaguyasatosi/absennow) | Aplikasi absensi | Dart |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>💌<br>Undangan Digital</h3>
+      <p>Momen spesial, cukup dibagikan<br>lewat satu tautan</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>💳<br>Cashless Kantin RFID</h3>
+      <p>Jajan tanpa uang tunai,<br>cukup tempel kartu</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🏫<br>Sistem Sekolah</h3>
+      <p>Kurikulum · Tahfidz · Kesiswaan<br>KPI · Kepegawaian</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📅<br>Booking Digital</h3>
+      <p>Pesan dan atur jadwal<br>secara online</p>
+    </td>
+  </tr>
+</table>
 
 ### 📊 Aktivitas
 
